@@ -1,0 +1,22 @@
+###user Registration
+
+POST http://localhost:4000/api/auth/register
+Content-Type : application/json
+
+{
+    "name":"John Doe",
+    "email":"johndoe@example.com",
+    "password":"password123",
+    "role":"artisan"
+}
+
+###user login
+
+POST http://localhost:4000/api/auth/login
+Content-Type : application/json
+
+
+{
+    "email":"johndoe@example.com",
+    "password":"password123"
+}
